@@ -216,16 +216,6 @@ pub fn builtin_provider_specs() -> Vec<ProviderSpec> {
         "idmsa.apple.com".to_string(),
       ],
     },
-    builtin_web_provider("instinct", "Instinct", "https://app.instinct.com/", &["instinct.com"]),
-    builtin_web_provider(
-      "grok",
-      "Grok Bot",
-      "https://x.com/i/chat",
-      &[
-        "x.com", "twitter.com", "grok.com", "x.ai", "cursor.com", "accounts.google.com",
-        "appleid.apple.com", "idmsa.apple.com", "github.com",
-      ],
-    ),
     ProviderSpec {
       info: ProviderInfo {
         id: ProviderId::hark(),
@@ -261,130 +251,10 @@ pub fn builtin_provider_specs() -> Vec<ProviderSpec> {
         "idmsa.apple.com".to_string(),
       ],
     },
-    ProviderSpec {
-      info: ProviderInfo {
-        id: ProviderId::cue(),
-        name: "Cue · Manus".to_string(),
-        short_name: "Cue".to_string(),
-        enabled: true,
-        status_text: "已启用".to_string(),
-        entry_url: "https://cue.im/login?from=desktop&type=signIn&desktopAgents=1&redirectUrl=https%3A%2F%2Fcue.im%2Flogin-success%3FdesktopAgents%3D1%26agentsScheme%3Dcuedev".to_string(),
-        homepage_url: "https://cue.im/".to_string(),
-        callback_origins: vec![
-          "https://cue.im".to_string(),
-          "https://www.cue.im".to_string(),
-          "https://manus.im".to_string(),
-          "https://www.manus.im".to_string(),
-        ],
-        verified_methods: vec![
-          "email".to_string(),
-          "google".to_string(),
-          "apple".to_string(),
-        ],
-        is_custom: false,
-      },
-      allowed_hosts: vec![
-        "cue.im".to_string(),
-        "manus.im".to_string(),
-        "api.manus.im".to_string(),
-        "manuscdn.com".to_string(),
-        "manus.space".to_string(),
-        "appleid.apple.com".to_string(),
-        "idmsa.apple.com".to_string(),
-      ],
-    },
-    ProviderSpec {
-      info: ProviderInfo {
-        id: ProviderId::xiaodou(),
-        name: "小豆 · 豆包".to_string(),
-        short_name: "小豆".to_string(),
-        enabled: true,
-        status_text: "已启用".to_string(),
-        entry_url: "https://www.doubao.com/".to_string(),
-        homepage_url: "https://www.doubao.com/".to_string(),
-        callback_origins: vec![
-          "https://www.doubao.com".to_string(),
-          "https://doubao.com".to_string(),
-        ],
-        verified_methods: vec![
-          "phone".to_string(),
-          "douyin".to_string(),
-          "cookie".to_string(),
-        ],
-        is_custom: false,
-      },
-      allowed_hosts: vec![
-        "doubao.com".to_string(),
-        "bytedance.com".to_string(),
-        "snssdk.com".to_string(),
-        "feishu.cn".to_string(),
-        "douyin.com".to_string(),
-        "byteimg.com".to_string(),
-        "bytednsdoc.com".to_string(),
-        "bytegecko.com".to_string(),
-        "cmpassport.com".to_string(),
-        "zjbyte.com".to_string(),
-        "zijieapi.com".to_string(),
-        "toutiao.com".to_string(),
-      ],
-    },
-    ProviderSpec {
-      info: ProviderInfo {
-        id: ProviderId::dot(),
-        name: "ChatGPT · Dot".to_string(),
-        short_name: "Dot".to_string(),
-        enabled: true,
-        status_text: "已启用".to_string(),
-        entry_url: "https://chatgpt.com/dots".to_string(),
-        homepage_url: "https://chatgpt.com/dots".to_string(),
-        callback_origins: vec![
-          "https://chatgpt.com".to_string(),
-          "https://chat.openai.com".to_string(),
-        ],
-        verified_methods: vec![
-          "email".to_string(),
-          "google".to_string(),
-          "apple".to_string(),
-          "cookie".to_string(),
-        ],
-        is_custom: false,
-      },
-      allowed_hosts: vec![
-        "chatgpt.com".to_string(),
-        "chat.openai.com".to_string(),
-        "openai.com".to_string(),
-        "auth.openai.com".to_string(),
-        "auth0.openai.com".to_string(),
-        "codex-cloud-backend.chatgpt.com".to_string(),
-        "oaistatic.com".to_string(),
-        "oaiusercontent.com".to_string(),
-        "cdn.oaistatic.com".to_string(),
-        "appleid.apple.com".to_string(),
-        "idmsa.apple.com".to_string(),
-      ],
-    },
-    ProviderSpec {
-      info: ProviderInfo {
-        id: ProviderId::gemini(),
-        name: "Gemini · Google".to_string(),
-        short_name: "Gemini".to_string(),
-        enabled: true,
-        status_text: "暂未支持".to_string(),
-        entry_url: "https://gemini.google.com/app".to_string(),
-        homepage_url: "https://gemini.google.com/app".to_string(),
-        callback_origins: vec!["https://gemini.google.com".to_string()],
-        verified_methods: vec!["cookie".to_string()],
-        is_custom: false,
-      },
-      allowed_hosts: vec![
-        "gemini.google.com".to_string(),
-        "google.com".to_string(),
-        "accounts.google.com".to_string(),
-        "googleusercontent.com".to_string(),
-        "lh3.googleusercontent.com".to_string(),
-        "content-push.googleapis.com".to_string(),
-      ],
-    },
+
+
+
+
   ]
 }
 
